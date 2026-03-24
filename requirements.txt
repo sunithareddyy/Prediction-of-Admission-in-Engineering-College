@@ -1,0 +1,5 @@
+numpy
+pandas
+Django>=3.2
+scikit-learn
+seaborn
